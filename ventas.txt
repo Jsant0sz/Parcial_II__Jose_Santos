@@ -1,0 +1,6 @@
+Ana,Mouse,1,85,85,0,85,Efectivo
+David,Teclado,2,150,300,6,294,Efectivo
+Jose Santos,SDD 1T,1,1000,1000,50,950,Tarjeta
+Ana,Mouse,1,85,85,0,85,Tarjeta
+David,Teclado,2,150,300,6,294,Efectivo
+Santos,SDD4 1T,1,1000,1000,50,950,Transferencia
